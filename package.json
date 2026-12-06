@@ -6,6 +6,9 @@
   "scripts": {
     "start": "node server.js"
   },
+  "engines": {
+    "node": "22.x"
+  },
   "keywords": ["ecocampus", "sustainability", "plastic-free", "pbl"],
   "author": "EcoCampus Team",
   "license": "ISC",

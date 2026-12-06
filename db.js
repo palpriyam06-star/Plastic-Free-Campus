@@ -1,8 +1,11 @@
 const { DatabaseSync } = require('node:sqlite');
 const bcrypt = require('bcryptjs');
 const path = require('path');
+const os = require('os');
 
-const dbPath = path.join(__dirname, 'ecocampus.db');
+const dbPath = process.env.VERCEL
+  ? path.join(os.tmpdir(), 'ecocampus.db')
+  : path.join(__dirname, 'ecocampus.db');
 const db = new DatabaseSync(dbPath);
 
 db.exec(`
